@@ -30,6 +30,20 @@
 - Movements can be pre-loaded into the car before moving.
 
 ## Robotic car kit
-- 2x Infrared Sensors
-- 1x Ultrasonic sensor
-- WiFi chip (for communication with web-portal)
+- Smart Robot Car Chassis (Top + Bottom)
+- 2 x DC Gear Motor
+- 2 x Black Slotted Disc
+- 2x Mini-Wheel
+- Motor Driver (L298N)
+- Ultrasonic Ranging Module (HC-SR04)
+- Bracket for Ultrasonic HC-SR04
+- 2x IR Line Tracking Module
+- 2x IR Optical Speed Sensor
+- Either Bluetooth Serial Transceiver (HC-05) or WiFi Serial Transceiver Module (ESP8266)
+- AA Batteries Holder
+- 4x AA Batteries
+- Jumper Cables
+- Small Screw Driver
+- Mounting Screws, Nuts and Spacer
+- 3-in 9-out Wire Connector
+- 6L Plastic Box
