@@ -2,7 +2,7 @@
 
 ### Build a robotic car (E.g. **Indi Car**)
 - Teach programming to kids (logical thinking)
-- Stretch based programming (block programming)
+- Scratch based programming (block programming)
 - Should have the ability to move from start point -> end point
 - The car should teach logic/programmming to young children
 - The car should be able to send and reflect data back onto the web-portal
