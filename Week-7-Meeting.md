@@ -1,30 +1,4 @@
 # WEEK 7 meeting
-> Tuesday 5pm 19/10/21
-
-- Tasks update
-  - Updates on 
-    - [x] Update requirements from Client Meeting 2 (Don)
-    - [ ] Update UC (Ivan) 
-      - [ ] Update Use Cases (Description)
-      - [ ] Update UCD (Diagram) 
-    - [x] M2 Formatting (Zuriel, rui ling) is like nit picking
-      - [x] Change the Headers
-      - [x] Check the grammar/spelling
-      - [x] Label the diagrams
-        - [x] Google doc does not handle labeling well
-    - [x] Process Plan
-      - [x] Gantt Chart timing change
-      - [x] Duration calculation
-  - Tasks for Week 7 
-    - [ ] Class diagram (Dylan)
-      - [ ] Planning classes
-    - [ ] Component Diagram (Don)
-      - [ ] Planning Components
-    - [ ] Sequence Diagram (Only for important UCs) (Rui Ling)
-      - [ ] Plan the UC to use
-        - [ ] UC 1
-        - [ ] UC 2
-
 ### Agenda
 - Gantt chart
 	- Add rows for design tasks
@@ -37,6 +11,7 @@
 
 ### Use Cases
 - Use Case Modelling
+
 
 ------------
 #### Users
