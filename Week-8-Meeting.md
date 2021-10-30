@@ -18,7 +18,7 @@ Dependencies
 - Creating challenges
 - Connect to car
 
-### 6 Task to during week 9:
+### 6 Task to do during week 9:
 - State diagram: Zuriel
 - Sequence Diagram : rui ling
 - Black Box test : Dylan
