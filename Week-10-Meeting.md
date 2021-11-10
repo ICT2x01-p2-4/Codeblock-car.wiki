@@ -36,7 +36,7 @@ Both can be used:
 ### Prof's notes
 - No presentation: relies heavily on the submission (esp 2 videos)
 - Webportal must be testable with the car
-- Offline testing: Dummy connection with the car (when the real car is not ready)
+- Offline testing: Dummy connection with the car
 
 ## Tasks for Week 10
 - Do the basic installations, try and familiarise Django
