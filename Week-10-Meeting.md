@@ -35,10 +35,10 @@ Both can be used:
 
 ### Prof's notes
 - No presentation: relies heavily on the submission (esp 2 videos)
-- Webportal must be testable with the car
+- Web portal must be testable with the car
 - Offline testing: Dummy connection with the car
 
 ## Tasks for Week 10
-- Do the basic installations, try and familiarise Django
+- Do the basic installations, try and familiarize Django
 - Read up on the document (reference is at the top) if unsure
 - Django testing framework (do some research)
